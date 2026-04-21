@@ -27,7 +27,7 @@
   "devDependencies": {
     "@getflywheel/eslint-config-local": "1.0.4",
     "@getflywheel/local": "^10.0.0",
-    "@types/node": "^12.7.12",
+    "@types/node": "^22.19.17",
     "eslint": "^5.0.0",
     "eslint-plugin-import": "^2.14.0",
     "eslint-plugin-react": "^7.11.1",
@@ -42,7 +42,9 @@
     "slash"
   ],
   "engines": {
-    "local-by-flywheel": "^5.0.0"
+    "local-by-flywheel": "^5.0.0",
+    "node": "^22.20.0",
+    "npm": "^10"
   },
   "bundleDependencies": [
     "fs-extra",
